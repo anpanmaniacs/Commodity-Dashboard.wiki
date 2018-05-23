@@ -1,6 +1,14 @@
-##Main Influences
-https://resourcetrade.earth/
-http://globe.cid.harvard.edu/
+## Main Influences
+
+### 2D
+
+[Resource Trade](https://resourcetrade.earth/)
+
+### 3D
+
+[Globe of Economic Complexity](http://globe.cid.harvard.edu/)
+
+[Small Arms Trade Globe](https://armsglobe.chromeexperiments.com/)
 
 ## Technologies
 
