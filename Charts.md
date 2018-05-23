@@ -1,1 +1,1 @@
-What are the charts we'll use?
+What are the charts that we'll use?
