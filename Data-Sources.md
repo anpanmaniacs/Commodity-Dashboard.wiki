@@ -5,7 +5,7 @@ Cleaned UN Comtrade [1962-2016](https://intl-atlas-downloads.s3.amazonaws.com/in
 
 If we really need 6 digit depth it can be found [here](https://atlas.media.mit.edu/en/resources/data/ "OEC's Data") 
 
-## Live && Stock Data
+## Live Stock Data
 //Soybean ETF Symbol: SOYB
 
 [IEX API](https://iextrading.com/developer/)
