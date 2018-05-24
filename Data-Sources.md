@@ -8,8 +8,9 @@ If we really need 6 digit depth it can be found [here](https://atlas.media.mit.e
 ## Live Stock Data
 //Soybean ETF Symbol: SOYB
 
-[IEX API](https://iextrading.com/developer/)
+[Alphavantage API](https://www.alphavantage.co/documentation/)
 
+[IEX API](https://iextrading.com/developer/)
 
 ## Commodity spot prices and futures
 [Quandl API](https://www.quandl.com/collections/markets/commodities)
