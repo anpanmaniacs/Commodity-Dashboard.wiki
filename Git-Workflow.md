@@ -17,3 +17,8 @@ Make a new branch for the feature you're working on
 Add remote upstream so that you can pull the Development branch from upstream
 
 `git remote add upstream https://github.com/anpanmaniacs/Commodity-Dashboard.git`
+
+***
+To pull our project into your workspace
+
+`git pull upstream Development`
