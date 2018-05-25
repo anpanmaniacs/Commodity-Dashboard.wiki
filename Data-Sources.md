@@ -17,3 +17,6 @@ If we really need 6 digit depth it can be found [here](https://atlas.media.mit.e
 
 ## USDA DATA
 [Soybeans & Oil Crops](https://www.ers.usda.gov/topics/crops/soybeans-oil-crops/related-data-statistics/)
+
+## Soybean Articles
+[Soybean Articles](https://github.com/vtyeh/Commodity-Dashboard/blob/Development/soybean_articles.csv)
