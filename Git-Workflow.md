@@ -31,11 +31,11 @@ Add remote upstream so that you can pull the Development branch from upstream
 
 Push your changes to your github
 
-```git add .
-
+```
+git add .
 git commit -m "<DESCRIPTION_OF_UPDATE>"
-
-git push```
+git push
+```
 
 *** 
 Make a pull request
