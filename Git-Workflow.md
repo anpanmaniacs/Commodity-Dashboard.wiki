@@ -30,12 +30,12 @@ Add remote upstream so that you can pull the Development branch from upstream
 **COPY YOUR CHANGES FROM YOUR WORKSPACE INTO YOUR LOCAL REPOSITORY**
 
 Push your changes to your github
-
+_note: the first time you will have to set upstream for push, it'll give you directions_
 ```
 git add .
 git commit -m "<DESCRIPTION_OF_UPDATE>"
-git push
+git push   
 ```
 
 *** 
-Make a pull request
+**Make a pull request**
