@@ -7,13 +7,10 @@ If we really need 6 digit depth it can be found [here](https://atlas.media.mit.e
 
 ## Live Stock Data
 //Soybean ETF Symbol: SOYB
-
-[Alphavantage API](https://www.alphavantage.co/documentation/)
-
-[IEX API](https://iextrading.com/developer/)
+[Yahoo Finance](https://finance.yahoo.com/quote/SOYB/history?p=SOYB)
 
 ## Commodity spot prices and futures
-[Quandl API](https://www.quandl.com/collections/markets/commodities)
+[Investing.com](https://www.investing.com/commodities/us-soybeans)
 
 ## USDA DATA
 [Soybeans & Oil Crops](https://www.ers.usda.gov/topics/crops/soybeans-oil-crops/related-data-statistics/)
